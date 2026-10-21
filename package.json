@@ -3,10 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "next": "^15.5.26",
+    "next": "15.5.28",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^7.18.4"
+    "react-router-dom": "^7.18.4",
+    "sharp": "0.35.5"
   },
   "devDependencies": {
     "@types/node": "^17.0.42",
@@ -14,14 +15,14 @@
     "@types/react-dom": "^18.0.11",
     "autoprefixer": "^10.4.8",
     "eslint": "8.57.0",
-    "eslint-config-next": "^15.5.26",
+    "eslint-config-next": "15.5.28",
     "postcss": "8.5.28",
     "tailwindcss": "^3.1.8",
     "typescript": "^5.9.3"
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node --version && next build",
     "start": "next start",
     "lint": "next lint"
   },
