@@ -27,7 +27,7 @@ const FrameComponent2: NextPage<FrameComponent2Type> = ({
 
   return (
     <div
-      className={`h-[548px] flex-1 bg-white overflow-hidden flex flex-col items-center justify-between py-2.5 px-[9px] box-border min-w-[332px] max-w-full text-center text-11xl text-gray-100 font-montserrat ${className}`}
+      className={`wash-card h-[548px] flex-1 bg-white overflow-hidden flex flex-col items-center justify-between py-2.5 px-[9px] box-border min-w-[332px] max-w-full text-center text-11xl text-gray-100 font-montserrat ${className}`}
     >
       <div
         className="w-[304px] flex flex-row items-center justify-center py-2.5 px-[9px] box-border"

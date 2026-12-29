@@ -14,16 +14,16 @@ const Info: FC<InfoType> = ({ className = "" }) => {
     >
       <div className="w-full flex flex-wrap items-center justify-center bg-[url('/desktop--3@3x.png')] bg-cover bg-no-repeat bg-top [row-gap:20px]">
         {/* Left Section */}
-        <div className="flex-[0.95] flex flex-col items-center justify-between py-10 px-9 min-w-[468px] max-w-full overflow-hidden mq750:min-w-full mq750:flex-1">
+        <div className="about-copy flex-[0.95] flex flex-col items-center justify-between py-10 px-9 min-w-[468px] max-w-full overflow-hidden mq750:min-w-full mq750:flex-1">
           {/* Heading */}
-          <div className="w-[607px] flex items-center justify-center">
+          <div className="about-heading w-[607px] flex items-center justify-center">
             <h2 className="text-inherit font-bold max-w-full text-center mq450:text-10xl mq1050:leading-[43px] mq1050:mt-32 mq1050:text-19xl mt-20">
               <p className="m-0">Why Englehart</p>
               <p className="m-0">Laundry Boutique?</p>
             </h2>
           </div>
           {/* Text Content */}
-          <div className="flex-grow flex items-center justify-center text-xl text-black text-justify p-2.5">
+          <div className="about-description flex-grow flex items-center justify-center text-xl text-black text-justify p-2.5">
             <div className="max-w-full mq450:text-base mt-16 mq1050:mt-[-30px] mq1050:leading-[28px] ">
               <p className="m-0">
                 As a family-owned and operated business, we understand how
@@ -50,7 +50,7 @@ const Info: FC<InfoType> = ({ className = "" }) => {
           </a>
         </div>
         {/* Right Section */}
-        <div className="flex-1 flex items-center justify-center py-10 px-5 min-w-[468px] max-w-full mq750:min-w-full">
+        <div className="about-illustration flex-1 flex items-center justify-center py-10 px-5 min-w-[468px] max-w-full mq750:min-w-full">
           <Image
             className="max-w-full max-h-full object-cover"
             loading="lazy"

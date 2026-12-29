@@ -17,17 +17,17 @@ const MainContent: NextPage<MainContentType> = ({ className = "" }) => {
       {/* Header Section */}
       <header className="self-stretch overflow-hidden flex flex-col items-center justify-center gap-4 max-w-full text-left text-6xl text-black font-outfit">
         {/* Top Bar */}
-        <div className="self-stretch bg-deepskyblue overflow-hidden flex flex-row items-center justify-between py-2.5 px-[60px] gap-5 mq750:pl-[30px] mq750:pr-[30px]">
-          <a href="#home" className="[text-decoration:none] relative font-medium text-[inherit]">
+        <div className="site-top-bar self-stretch bg-deepskyblue overflow-hidden flex flex-row items-center justify-between py-2.5 px-[60px] gap-5 mq750:pl-[30px] mq750:pr-[30px]">
+          <a href="#home" className="site-brand [text-decoration:none] relative font-medium text-[inherit]">
             Englehart Laundry Boutique
           </a>
-          <a href={`tel:${site.telephone}`} className="[text-decoration:none] text-[inherit] w-[236px] relative font-medium font-montserrat whitespace-pre-wrap inline-block shrink-0 mq450:w-[200px]">
+          <a href={`tel:${site.telephone}`} className="site-phone [text-decoration:none] text-[inherit] w-[236px] relative font-medium font-montserrat whitespace-pre-wrap inline-block shrink-0 mq450:w-[200px]">
             {site.phone}
           </a>
         </div>
 
         {/* Navigation Bar */}
-        <div className="self-stretch flex flex-row items-center justify-between py-0 px-[60px] box-border max-w-full text-xl text-gray-100 font-montserrat mq750:pl-[30px] mq750:pr-[30px]">
+        <div className="site-navigation self-stretch flex flex-row items-center justify-between py-0 px-[60px] box-border max-w-full text-xl text-gray-100 font-montserrat mq750:pl-[30px] mq750:pr-[30px]">
           {/* Logo */}
           <Image
             className="h-16 w-[71px] relative object-cover"
@@ -59,7 +59,7 @@ const MainContent: NextPage<MainContentType> = ({ className = "" }) => {
 
           {/* Dropdown Menu Toggle for Large Screens */}
           <button
-            className="hidden lg:flex cursor-pointer text-gray-100"
+            className="mobile-menu-toggle hidden lg:flex cursor-pointer text-gray-100"
             type="button"
             aria-label={isMenuOpen ? "Close navigation" : "Open navigation"}
             aria-expanded={isMenuOpen}
@@ -126,10 +126,10 @@ const MainContent: NextPage<MainContentType> = ({ className = "" }) => {
 
       {/* Main Content Section */}
       <div className="self-stretch bg-white overflow-hidden flex flex-col items-start justify-start">
-        <div className="self-stretch h-[845px] overflow-hidden shrink-0 flex flex-col items-end justify-start relative bg-[url('/hero-image-container@3x.png')] bg-cover bg-no-repeat bg-[top]">
+        <div className="laundry-hero self-stretch h-[845px] overflow-hidden shrink-0 flex flex-col items-end justify-start relative bg-[url('/hero-image-container@3x.png')] bg-cover bg-no-repeat bg-[top]">
           <Image
             className="absolute top-0 right-0 object-cover max-w-full h-auto mq750:w-[250px] mq750:h-[200px] mq450:w-[150px] mq450:h-[150px]"
-            loading="lazy"
+            priority
             width={401}
             height={323}
             alt="Englehart Laundry Boutique"

@@ -6,7 +6,8 @@ export const site = {
   phone: "+1 (705) 492-8910",
   telephone: "+17054928910",
   image: "https://www.englehartlaundry.ca/hero-image-container@3x.png",
-  directions: "https://www.google.com/maps/search/?api=1&query=41+Third+St%2C+Englehart%2C+ON+P0J+1H0",
+  directions: "https://www.google.com/maps/search/?api=1&query=Englehart%20Laundry%20Boutique%2C%2041%20Third%20St%2C%20Englehart%2C%20Ontario",
+  facebook: "https://www.facebook.com/profile.php?id=61571775994455",
 };
 
 export const businessSchema = {
@@ -19,6 +20,7 @@ export const businessSchema = {
   telephone: site.telephone,
   image: site.image,
   logo: `${site.url}logo-1@2x.png`,
+  sameAs: [site.facebook],
   address: {
     "@type": "PostalAddress",
     streetAddress: "41 Third St.",

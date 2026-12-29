@@ -12,9 +12,9 @@ const EnglehartBoutiqueLaundary: NextPage = () => {
     <div id="home" className="w-full relative bg-white overflow-hidden flex flex-col items-start justify-start gap-2.5 leading-[normal] tracking-[normal]">
       <Seo />
       <MainContent />
-      <section className="self-stretch bg-white overflow-hidden flex flex-row items-start justify-start flex-wrap content-start py-2.5 px-5 md:px-[272px] box-border max-w-full">
+      <section className="visit-cta self-stretch bg-white overflow-hidden flex flex-row items-start justify-start flex-wrap content-start py-2.5 px-5 md:px-[272px] box-border max-w-full">
         <a
-          className="cursor-pointer border-none py-[23px] pl-[27px] pr-[25px] bg-deepskyblue flex rounded-xl overflow-hidden flex-row items-start justify-start box-border max-w-full hover:bg-skyblue lg:w-[500px] lg:h-[100px] mx-auto"
+          className="visit-link cursor-pointer border-none py-[23px] pl-[27px] pr-[25px] bg-deepskyblue flex rounded-xl overflow-hidden flex-row items-start justify-start box-border max-w-full hover:bg-skyblue lg:w-[500px] lg:h-[100px] mx-auto"
           href="#contact"
         >
           <b className="h-[42.7px] flex-1 relative text-5xl md:text-9xl inline-block font-montserrat text-white text-center">
