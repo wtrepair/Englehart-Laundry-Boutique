@@ -45,7 +45,7 @@ const FrameComponent2: NextPage<FrameComponent2Type> = ({
         loading="lazy"
         width={332}
         height={361}
-        alt=""
+        alt={kidsHockeyGear?.trim() || "Laundry items"}
         src={winterWear}
       />
     </div>  

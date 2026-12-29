@@ -11,6 +11,7 @@ const Photos1: NextPage<Photos1Type> = ({ className = "" }) => {
     <section
       className={`self-stretch flex flex-col items-start justify-start max-w-full text-center text-11xl text-gray-100 font-montserrat ${className}`}
       data-scroll-to="photos"
+      id="services"
     >
       <div className="self-stretch bg-white overflow-hidden flex flex-row items-start justify-center flex-wrap content-start py-6 px-80 box-border gap-[100px] max-w-full lg:gap-[50px] lg:pl-40 lg:pr-40 lg:box-border mq750:gap-[25px] mq750:py-5 mq750:px-20 mq750:box-border mq450:pl-5 mq450:pr-5 mq450:box-border">
         <FrameComponent2

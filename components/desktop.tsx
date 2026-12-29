@@ -20,18 +20,18 @@ const Desktop: NextPage<DesktopType> = ({ className = "" }) => {
                 Clean clothes, hassle-free, at a price you’ll love!
               </div>
             </div>
-            <button className="cursor-pointer [border:none] pt-[11.8px] px-[19px] pb-[12.5px] bg-white w-[187.7px] rounded-xl overflow-hidden flex flex-col items-end justify-start box-border hover:bg-gainsboro-100 sm:w-full sm:text-center">
+            <a href="#contact" className="[text-decoration:none] cursor-pointer [border:none] pt-[11.8px] px-[19px] pb-[12.5px] bg-white w-[187.7px] rounded-xl overflow-hidden flex flex-col items-end justify-start box-border hover:bg-gainsboro-100 sm:w-full sm:text-center">
               <div className="w-full text-xl font-medium font-montserrat text-black inline-block">
                 Contact Us
               </div>
-            </button>
+            </a>
           </div>
         </div>
 
         <div className="flex-1 flex flex-col items-start justify-start gap-[23px] min-w-[310px] max-w-full text-left text-29xl sm:text-center sm:items-center">
-          <h1 className="m-0 relative text-inherit font-bold font-[inherit] md:text-19xl sm:text-10xl  mq450:text-9xl">
+          <h2 className="m-0 relative text-inherit font-bold font-[inherit] md:text-19xl sm:text-10xl  mq450:text-9xl">
             CLEANING DONE RIGHT
-          </h1>
+          </h2>
           <div className="relative text-xl text-black md:text-lg sm:text-base mq450:text-sm">
             We provide a service that ensures your clothes are thoroughly
             cleaned with ease and efficiency. Enjoy the convenience of using

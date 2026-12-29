@@ -10,13 +10,14 @@ const BenefitsList: NextPage<BenefitsListType> = ({ className = "" }) => {
     <section
       className={`self-stretch bg-white overflow-hidden flex flex-col items-start justify-start gap-2.5 max-w-full text-center text-29xl text-black font-montserrat ${className}`}
       data-scroll-to="benefits-list"
+      id="benefits"
     >
       <div className="self-stretch overflow-hidden flex flex-col items-center justify-center max-w-full mq750:gap-[30px]">
         <div className="self-stretch flex flex-row items-center justify-center py-10 px-0 box-border bg-[url('/benefits-container@3x.png')] bg-cover bg-no-repeat bg-[top] max-w-full">
           <div className="flex-1 flex flex-row items-center justify-center flex-wrap content-center max-w-full">
-            <h1 className="m-0 flex-1 relative text-inherit leading-[60px] font-bold font-[inherit] inline-block [text-shadow:1px_0_0_rgba(0,_0,_0,_0.2),_0_1px_0_rgba(0,_0,_0,_0.2),_-1px_0_0_rgba(0,_0,_0,_0.2),_0_-1px_0_rgba(0,_0,_0,_0.2)] max-w-full mq450:text-10xl mq450:leading-[36px] mq1050:text-19xl mq1050:leading-[48px]">
+            <h2 className="m-0 flex-1 relative text-inherit leading-[60px] font-bold font-[inherit] inline-block [text-shadow:1px_0_0_rgba(0,_0,_0,_0.2),_0_1px_0_rgba(0,_0,_0,_0.2),_-1px_0_0_rgba(0,_0,_0,_0.2),_0_-1px_0_rgba(0,_0,_0,_0.2)] max-w-full mq450:text-10xl mq450:leading-[36px] mq1050:text-19xl mq1050:leading-[48px]">
               Benefits of Using a Laundromat
-            </h1>
+            </h2>
           </div>
         </div>
       </div>

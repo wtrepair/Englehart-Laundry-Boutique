@@ -1,33 +1,26 @@
 import { FC } from "react";
 import Image from "next/image";
-import { useCallback } from "react";
 
 export type InfoType = {
   className?: string;
 };
 
 const Info: FC<InfoType> = ({ className = "" }) => {
-    const onPolitisContainerClick = useCallback(() => {
-      const anchor = document.querySelector("[data-scroll-to='benefits-list']");
-      if (anchor) {
-        anchor.scrollIntoView({ block: "start", behavior: "smooth" });
-      }
-    }, []);
-
   return (
     <section
       className={`flex flex-wrap items-start justify-start max-w-full text-left text-29xl text-gray-100 font-montserrat ${className}`}
       data-scroll-to="info"
+      id="about"
     >
       <div className="w-full flex flex-wrap items-center justify-center bg-[url('/desktop--3@3x.png')] bg-cover bg-no-repeat bg-top [row-gap:20px]">
         {/* Left Section */}
         <div className="flex-[0.95] flex flex-col items-center justify-between py-10 px-9 min-w-[468px] max-w-full overflow-hidden mq750:min-w-full mq750:flex-1">
           {/* Heading */}
           <div className="w-[607px] flex items-center justify-center">
-            <h1 className="text-inherit font-bold max-w-full text-center mq450:text-10xl mq1050:leading-[43px] mq1050:mt-32 mq1050:text-19xl mt-20">
+            <h2 className="text-inherit font-bold max-w-full text-center mq450:text-10xl mq1050:leading-[43px] mq1050:mt-32 mq1050:text-19xl mt-20">
               <p className="m-0">Why Englehart</p>
-              <p className="m-0">Boutique Laundry?</p>
-            </h1>
+              <p className="m-0">Laundry Boutique?</p>
+            </h2>
           </div>
           {/* Text Content */}
           <div className="flex-grow flex items-center justify-center text-xl text-black text-justify p-2.5">
@@ -49,12 +42,12 @@ const Info: FC<InfoType> = ({ className = "" }) => {
             </div>
           </div>
           {/* Button */}
-          <button
-            className="py-4 px-10 bg-white rounded-xl hover:bg-gainsboro-100 text-black text-5xl font-outfit"
-            onClick={onPolitisContainerClick}
+          <a
+            className="[text-decoration:none] py-4 px-10 bg-white rounded-xl hover:bg-gainsboro-100 text-black text-5xl font-outfit"
+            href="#benefits"
           >
             Read More
-          </button>
+          </a>
         </div>
         {/* Right Section */}
         <div className="flex-1 flex items-center justify-center py-10 px-5 min-w-[468px] max-w-full mq750:min-w-full">

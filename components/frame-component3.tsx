@@ -34,7 +34,7 @@ const FrameComponent3: NextPage<FrameComponent3Type> = ({
         loading="lazy"
         width={332}
         height={361}
-        alt=""
+        alt={bulkyWinterWear || "Laundry items"}
         src={frame34}
       />
       <div

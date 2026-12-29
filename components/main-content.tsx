@@ -1,6 +1,7 @@
 import type { NextPage } from "next";
-import { useState, useCallback } from "react";
+import { useState } from "react";
 import Image from "next/image";
+import { site } from "../lib/site";
 
 export type MainContentType = {
   className?: string;
@@ -8,27 +9,6 @@ export type MainContentType = {
 
 const MainContent: NextPage<MainContentType> = ({ className = "" }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-  const onAboutUsTextClick = useCallback(() => {
-    const anchor = document.querySelector("[data-scroll-to='info']");
-    if (anchor) {
-      anchor.scrollIntoView({ block: "start", behavior: "smooth" });
-    }
-  }, []);
-
-  const onServicesTextClick = useCallback(() => {
-    const anchor = document.querySelector("[data-scroll-to='photos']");
-    if (anchor) {
-      anchor.scrollIntoView({ block: "start", behavior: "smooth" });
-    }
-  }, []);
-
-  const onOrderClick = useCallback(() => {
-    const anchor = document.querySelector("[data-scroll-to='footer']");
-    if (anchor) {
-      anchor.scrollIntoView({ block: "start", behavior: "smooth" });
-    }
-  }, []);
 
   return (
     <section
@@ -38,12 +18,12 @@ const MainContent: NextPage<MainContentType> = ({ className = "" }) => {
       <header className="self-stretch overflow-hidden flex flex-col items-center justify-center gap-4 max-w-full text-left text-6xl text-black font-outfit">
         {/* Top Bar */}
         <div className="self-stretch bg-deepskyblue overflow-hidden flex flex-row items-center justify-between py-2.5 px-[60px] gap-5 mq750:pl-[30px] mq750:pr-[30px]">
-          <a className="[text-decoration:none] relative font-medium text-[inherit]">
+          <a href="#home" className="[text-decoration:none] relative font-medium text-[inherit]">
             Englehart Laundry Boutique
           </a>
-          <div className="w-[236px] relative font-medium font-montserrat whitespace-pre-wrap inline-block shrink-0 mq450:w-[200px]">
-            +1 (705) 492-8910
-          </div>
+          <a href={`tel:${site.telephone}`} className="[text-decoration:none] text-[inherit] w-[236px] relative font-medium font-montserrat whitespace-pre-wrap inline-block shrink-0 mq450:w-[200px]">
+            {site.phone}
+          </a>
         </div>
 
         {/* Navigation Bar */}
@@ -54,24 +34,24 @@ const MainContent: NextPage<MainContentType> = ({ className = "" }) => {
             loading="lazy"
             width={71}
             height={64}
-            alt=""
+            alt="Englehart Laundry Boutique logo"
             src="/logo-1@2x.png"
           />
 
           {/* Navigation Links for Small and Medium Screens */}
           <div className="lg:hidden flex items-center justify-center gap-8">
-            <a className="[text-decoration:none] relative font-medium text-[inherit]">
+            <a href="#home" className="[text-decoration:none] relative font-medium text-[inherit]">
               Home
             </a>
             <a
               className="[text-decoration:none] relative text-[inherit] cursor-pointer"
-              onClick={onAboutUsTextClick}
+              href="#about"
             >
               About Us
             </a>
             <a
               className="[text-decoration:none] relative text-[inherit] cursor-pointer"
-              onClick={onServicesTextClick}
+              href="#services"
             >
               Services
             </a>
@@ -80,6 +60,10 @@ const MainContent: NextPage<MainContentType> = ({ className = "" }) => {
           {/* Dropdown Menu Toggle for Large Screens */}
           <button
             className="hidden lg:flex cursor-pointer text-gray-100"
+            type="button"
+            aria-label={isMenuOpen ? "Close navigation" : "Open navigation"}
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-navigation"
             onClick={() => setIsMenuOpen((prev) => !prev)}
           >
             <svg
@@ -99,41 +83,44 @@ const MainContent: NextPage<MainContentType> = ({ className = "" }) => {
           </button>
 
           {/* Contact Us Button for Small and Medium Screens */}
-          <button
+          <a
             className="lg:hidden cursor-pointer [border:none] py-5 px-[41px] bg-deepskyblue rounded-xl overflow-hidden hover:bg-skyblue"
-            onClick={onOrderClick}
+            href="#contact"
           >
-            <a className="[text-decoration:none] flex-1 relative text-xl font-montserrat text-white text-center inline-block">
+            <span className="flex-1 relative text-xl font-montserrat text-white text-center inline-block">
               Contact Us
-            </a>
-          </button>
+            </span>
+          </a>
         </div>
 
         {/* Dropdown Menu for Large Screens */}
         {isMenuOpen && (
-          <div className="hidden lg:flex flex-col items-center justify-start gap-4 w-full bg-deepskyblue py-4">
-            <a className="[text-decoration:none] font-medium text-[inherit]">
+          <nav id="mobile-navigation" aria-label="Main navigation" className="hidden lg:flex flex-col items-center justify-start gap-4 w-full bg-deepskyblue py-4">
+            <a href="#home" onClick={() => setIsMenuOpen(false)} className="[text-decoration:none] font-medium text-[inherit]">
               Home
             </a>
             <a
               className="[text-decoration:none] font-medium text-[inherit] cursor-pointer"
-              onClick={onAboutUsTextClick}
+              href="#about"
+              onClick={() => setIsMenuOpen(false)}
             >
               About Us
             </a>
             <a
               className="[text-decoration:none] font-medium text-[inherit] cursor-pointer"
-              onClick={onServicesTextClick}
+              href="#services"
+              onClick={() => setIsMenuOpen(false)}
             >
               Services
             </a>
-            <button
-              className="cursor-pointer [border:none] py-2 px-4 bg-white rounded-md text-deepskyblue font-medium hover:bg-gainsboro-100"
-              onClick={onOrderClick}
+            <a
+              className="[text-decoration:none] cursor-pointer [border:none] py-2 px-4 bg-white rounded-md text-deepskyblue font-medium hover:bg-gainsboro-100"
+              href="#contact"
+              onClick={() => setIsMenuOpen(false)}
             >
               Contact Us
-            </button>
-          </div>
+            </a>
+          </nav>
         )}
       </header>
 
@@ -145,7 +132,7 @@ const MainContent: NextPage<MainContentType> = ({ className = "" }) => {
             loading="lazy"
             width={401}
             height={323}
-            alt=""
+            alt="Englehart Laundry Boutique"
             src="/logo-white-andtranspanret-1@2x.png"
           />
         </div>
